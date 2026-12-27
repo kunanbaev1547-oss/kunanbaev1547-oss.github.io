@@ -1,0 +1,10 @@
+{
+  "name": "Дело в кармане: А46-3538",
+  "short_name": "Дело 3538",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ee",
+  "theme_color": "#f4f2ee"
+}
